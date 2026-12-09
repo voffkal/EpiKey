@@ -19,6 +19,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://t.me/EpiKeyMacOS">Telegram</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://t.me/EpiKeyChat">Чат</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#english">English</a>
 </p>
 
@@ -115,7 +117,7 @@ EpiKey написан на Swift и работает с macOS напрямую, 
 бесплатный: он действует 7 дней, потом вы получаете новый. Об изменениях условий расскажем в Telegram.
 
 1. В меню ввода EpiKey выберите **«Скопировать ID этого Mac»**.
-2. Пришлите ID в [Telegram](https://t.me/EpiKeyMacOS) — в ответ придёт ключ.
+2. Пришлите ID в [чат EpiKey](https://t.me/EpiKeyChat) или в личные сообщения — в ответ придёт ключ.
 3. **«Ввести ключ…»** → вставьте строку → сохраните.
 
 Ключ привязан к вашему Mac и на другом не работает. Позже появится недорогой ключ на версию нейросети: купили
@@ -149,7 +151,7 @@ EpiKey написан на Swift и работает с macOS напрямую, 
   input method. Signed and notarized by Apple.
 
 **Free in early access.** The neural network is unlocked with a personal key bound to your Mac: copy your Mac ID from
-the EpiKey input menu and send it to [Telegram](https://t.me/EpiKeyMacOS). A free key lasts 7 days, then you
+the EpiKey input menu and send it to the [EpiKey chat](https://t.me/EpiKeyChat). A free key lasts 7 days, then you
 get a new one. An inexpensive key for a model version, with no renewals, is coming later.
 [Download for Mac →](../../releases/latest)
 
