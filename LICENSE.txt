@@ -1,0 +1,27 @@
+EpiKey — License Agreement
+
+Copyright © 2026 Vladimir Kim. All rights reserved.
+
+By installing or using EpiKey ("the Software") you agree to this Agreement. If you do not agree, do not install it.
+
+1. License. The Software is licensed, not sold. You may install and use it free of charge on Macs that you own or control.
+
+   Key. Features based on the language model (automatic word correction) work only with a valid key. Keys are issued by the author, free of charge during early access. Each key is personal, bound to the Mac listed in it and valid until the date stated in it. The author may stop issuing free keys at any time and offer paid ones. Without a valid key, layout switching and manual word conversion remain available. The author may revoke a key, including for a breach of this Agreement.
+
+2. Restrictions. Except to the extent applicable law expressly permits it despite this restriction, you may not:
+   a) reverse engineer, decompile or disassemble the Software;
+   b) extract, copy, decrypt or reuse the language model, word lists or any other data files contained in the Software, in whole or in part, or use them to build or train another product;
+   c) modify, rent, sell, sublicense or redistribute the Software, or remove any copyright or attribution notices;
+   d) share, publish or sell a key, or circumvent or disable the key check.
+
+3. Privacy. The text you type is processed on your Mac only and is never sent anywhere. Every few days the Software confirms its key with the Licensor's server, sending only the key string, the Mac ID and a random key of this installation. A key is issued for one Mac by its ID; another Mac gets a new key. Without confirmation the language model keeps working for up to 7 days and is then turned off until the next confirmation.
+
+4. Third-party data. The language model was trained on publicly licensed datasets. Their attributions are in the NOTICE file inside the application bundle and remain under their own licenses.
+
+5. No warranty. The Software is provided "as is", without warranty of any kind, express or implied, including fitness for a particular purpose and non-infringement.
+
+6. Limitation of liability. To the maximum extent permitted by law, the author is not liable for any damages arising from the use of, or inability to use, the Software, including lost data or text.
+
+7. Termination. This license ends automatically if you breach it. You must then delete the Software.
+
+8. Contact. Keys and questions: Telegram https://t.me/EpiKeyMacOS
