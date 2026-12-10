@@ -83,7 +83,7 @@ EpiKey написан на Swift и работает с macOS напрямую, 
 | **0,09 мс** на нажатие | в 90 раз быстрее одного кадра на экране 120 Гц |
 | **35 мс** на запуск нейросети | готова раньше, чем вы начнёте печатать |
 | **< 1 МБ** на диске | вместе с нейросетью |
-| **1 КБ** в сеть раз в три дня | только ключ, ни буквы текста |
+| **1 КБ** в сеть раз в три дня | только проверка ключа, ни буквы текста |
 
 ## Приватность. Без компромиссов.
 
@@ -92,11 +92,14 @@ EpiKey написан на Swift и работает с macOS напрямую, 
 
 - **Ваш текст и буфер обмена не уходят никуда.** EpiKey не читает буфер обмена вообще, а набранный текст
   разбирает только на Mac. Нейросеть работает без интернета. В сеть ходит только проверка ключа доступа:
-  раз в несколько дней EpiKey отправляет строку ключа и ID Mac, больше ничего. Нет интернета — ключ
-  продолжает действовать ещё 7 дней.
+  раз в несколько дней EpiKey отправляет строку ключа, ID Mac, ID версии нейросети и случайный ключ этой
+  установки, больше ничего. Запрос идёт через сеть Tailscale: она видит IP-адрес и время запроса, сервер EpiKey
+  IP не записывает. Нет интернета — нейросеть работает до 7 дней с последней проверки.
 - **Без разрешений.** Ни «Универсального доступа», ни «Мониторинга ввода». EpiKey — настоящий метод ввода macOS,
   такой же, как встроенные раскладки.
-- **Без следов.** Набранный текст не уходит с Mac и не записывается.
+- **Без следов.** Набранный текст не уходит с Mac и не записывается. В терминале EpiKey читает историю команд
+  zsh (`~/.zsh_history`), чтобы не исправлять ваши команды: берёт из неё только названия вроде `git push` и никуда
+  их не отправляет.
 - **Проверен Apple.** Подписан и нотаризован: macOS сама убеждается, что программу никто не подменил.
 
 ## Установка за минуту
@@ -147,8 +150,12 @@ EpiKey написан на Swift и работает с macOS напрямую, 
 - **No GPU, no gigabytes.** An atomic neural network: 26 thousand parameters instead of billions, trained on
   30 million words, under 0.2 MB. Written in Swift, talking to macOS directly. 19 MB of memory, 0% CPU when idle, 0.09 ms per keystroke.
 - **Private by design.** Your typing and clipboard never leave the Mac (EpiKey never reads the clipboard): the neural
-  network works offline; only the access key is checked every few days (the key and Mac ID). Passwords are never seen. No Accessibility or Input Monitoring permissions — a genuine macOS
-  input method. Signed and notarized by Apple.
+  network works offline. Every few days EpiKey checks its access key, sending the key, the Mac ID, the model version ID
+  and a random install key over the Tailscale network, which sees the IP address and time of the request. Offline, the
+  neural network keeps working for up to 7 days after the last check. In the terminal EpiKey reads your zsh history
+  (`~/.zsh_history`) to leave commands like `git push` alone; it keeps only the command names and never sends them.
+  Passwords are never seen. No Accessibility or Input Monitoring permissions — a genuine macOS input method.
+  Signed and notarized by Apple.
 
 **Free in early access.** The neural network is unlocked with a personal key bound to your Mac: copy your Mac ID from
 the EpiKey input menu and send it to the [EpiKey chat](https://t.me/EpiKeyChat). A free key lasts 7 days, then you

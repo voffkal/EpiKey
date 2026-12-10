@@ -14,7 +14,7 @@ By installing or using EpiKey ("the Software") you agree to this Agreement. If y
    c) modify, rent, sell, sublicense or redistribute the Software, or remove any copyright or attribution notices;
    d) share, publish or sell a key, or circumvent or disable the key check.
 
-3. Privacy. The text you type is processed on your Mac only and is never sent anywhere. Every few days the Software confirms its key with the Licensor's server, sending only the key string, the Mac ID and a random key of this installation. A key is issued for one Mac by its ID; another Mac gets a new key. Without confirmation the language model keeps working for up to 7 days and is then turned off until the next confirmation.
+3. Privacy. The text you type is processed on your Mac only and is never sent anywhere. Every few days the Software confirms its key with the Licensor's server, sending only the key string, the Mac ID, the language model version ID and a random key of this installation. The request travels over the Tailscale network, which can see its IP address and time; the Licensor's server does not store IP addresses. A key is issued for one Mac by its ID; another Mac gets a new key. Without confirmation the language model keeps working for up to 7 days after the last confirmation and is then turned off until the next one. To avoid correcting terminal commands, the Software reads your zsh command history (~/.zsh_history) on your Mac and takes only command names from it; they are not saved and never leave your Mac.
 
 4. Third-party data. The language model was trained on publicly licensed datasets. Their attributions are in the NOTICE file inside the application bundle and remain under their own licenses.
 
