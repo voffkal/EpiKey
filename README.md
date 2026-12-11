@@ -19,6 +19,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://t.me/EpiKeyMacOS">Telegram</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://t.me/epikeyforusers_bot">Ключ</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://t.me/EpiKeyChat">Чат</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#english">English</a>
@@ -95,6 +97,10 @@ EpiKey написан на Swift и работает с macOS напрямую, 
   раз в несколько дней EpiKey отправляет строку ключа, ID Mac, ID версии нейросети и случайный ключ этой
   установки, больше ничего. Запрос идёт через сеть Tailscale: она видит IP-адрес и время запроса, сервер EpiKey
   IP не записывает. Нет интернета — нейросеть работает до 7 дней с последней проверки.
+- **Бот выдачи ключей** в Telegram хранит номер ключа, ваш ID Telegram, ID Mac и даты ключа — без имени и
+  переписки. Ник (без ника — ID Telegram) записан в самом ключе: его показывает меню EpiKey. Записи удаляются сами
+  через 30 дней после срока ключа, а командой /forget — сразу, если ключ уже истёк. Отозванный ключ хранится, пока
+  отзыв не снят.
 - **Без разрешений.** Ни «Универсального доступа», ни «Мониторинга ввода». EpiKey — настоящий метод ввода macOS,
   такой же, как встроенные раскладки.
 - **Без следов.** Набранный текст не уходит с Mac и не записывается. В терминале EpiKey читает историю команд
@@ -120,7 +126,7 @@ EpiKey написан на Swift и работает с macOS напрямую, 
 бесплатный: он действует 7 дней, потом вы получаете новый. Об изменениях условий расскажем в Telegram.
 
 1. В меню ввода EpiKey выберите **«Скопировать ID этого Mac»**.
-2. Пришлите ID в [чат EpiKey](https://t.me/EpiKeyChat) или в личные сообщения — в ответ придёт ключ.
+2. Пришлите ID боту [@epikeyforusers_bot](https://t.me/epikeyforusers_bot) — ключ придёт сразу.
 3. **«Ввести ключ…»** → вставьте строку → сохраните.
 
 Ключ привязан к вашему Mac и на другом не работает. Позже появится недорогой ключ на версию нейросети: купили
@@ -154,12 +160,15 @@ EpiKey написан на Swift и работает с macOS напрямую, 
   and a random install key over the Tailscale network, which sees the IP address and time of the request. Offline, the
   neural network keeps working for up to 7 days after the last check. In the terminal EpiKey reads your zsh history
   (`~/.zsh_history`) to leave commands like `git push` alone; it keeps only the command names and never sends them.
+  The key bot in Telegram stores the key number, your Telegram ID, the Mac ID and the key dates — no name, no chat
+  history; your username (or Telegram ID) is written into the key itself and shown in the EpiKey menu. Records are
+  deleted 30 days after the key expires, or at once with /forget once the key has expired.
   Passwords are never seen. No Accessibility or Input Monitoring permissions — a genuine macOS input method.
   Signed and notarized by Apple.
 
 **Free in early access.** The neural network is unlocked with a personal key bound to your Mac: copy your Mac ID from
-the EpiKey input menu and send it to the [EpiKey chat](https://t.me/EpiKeyChat). A free key lasts 7 days, then you
-get a new one. An inexpensive key for a model version, with no renewals, is coming later.
+the EpiKey input menu and send it to the bot [@epikeyforusers_bot](https://t.me/epikeyforusers_bot); the key comes back
+at once. A free key lasts 7 days, then you get a new one. An inexpensive key for a model version, with no renewals, is coming later.
 [Download for Mac →](../../releases/latest)
 
 <p align="center"><sub>© 2026 Vladimir Kim</sub></p>
